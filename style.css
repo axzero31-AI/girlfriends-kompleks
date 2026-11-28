@@ -873,3 +873,18 @@ body {
   .footer p { font-size: 10px; line-height: 1.5; }
   .footer-meta { gap: 7px 12px; font-size: 9px; line-height: 1.5; }
 }
+
+/* Spotify search and player */
+.spotify-panel { margin-top: 14px; }
+.spotify-search-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; margin-top: 12px; }
+.spotify-search-form input { width: 100%; min-width: 0; }
+.spotify-help { margin: 10px 0 0; color: var(--muted); font-size: 11px; line-height: 1.6; }
+.spotify-empty { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 14px; padding: 14px; border: 1px dashed var(--line-strong); border-radius: 12px; color: var(--muted); }
+.spotify-empty > span { color: var(--pink); font-size: 25px; }
+.spotify-empty p { flex: 1; margin: 0; }
+.spotify-embed { display: block; width: 100%; max-width: 100%; margin-top: 14px; border: 0; border-radius: 12px; background: rgba(0,0,0,.18); }
+@media (max-width: 600px) {
+  .spotify-search-form { grid-template-columns: minmax(0, 1fr); }
+  .spotify-search-form .button { width: 100%; }
+  .spotify-panel { padding: 15px; }
+}
