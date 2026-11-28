@@ -1,0 +1,9 @@
+{
+  "appId": "com.axzero31.girlfriendskompleks",
+  "appName": "Girlfriends Kompleks",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false
+  }
+}
