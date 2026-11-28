@@ -863,7 +863,7 @@ body {
   .music-card .track-info b, .music-card .track-info small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .music-card .track-info b { font-size: 12px; }
   .music-card .track-info small { font-size: 10px; }
-  .music-controls { grid-area: controls; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: center; gap: 8px; width: 100%; }
+  .music-controls { grid-area: controls; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); align-items: center; gap: 7px; width: 100%; }
   .music-card .player-control { width: 100%; min-width: 0; height: 40px; flex: initial; }
   .music-card .volume-control { width: 100%; max-width: none; min-width: 0; margin: 0; }
   .music-card .seek-control { display: block; min-width: 0; margin-top: 4px; }
