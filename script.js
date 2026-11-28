@@ -5,7 +5,7 @@ const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const KEYS = ['settings','todos','wishes','story','letters','capsules','book','quiz','mood','theme','game-history'];
 const defaults = {
-  settings: { abbas: 'Abbas', uun: 'Nurul Miftha Jannah (Uun)', startDate: '2026-07-31', abbasBirthday: '2004-07-31', uunBirthday: '2006-01-09', theme: 'dark', motion: true, volume: .7, repeat: false, shuffle: false, music: '', musicTracks: [], musicIndex: 0 },
+  settings: { abbas: 'Abbas', uun: 'Uun', startDate: '2026-07-31', abbasBirthday: '2004-07-31', uunBirthday: '2006-01-09', theme: 'dark', motion: true, volume: .7, repeat: false, shuffle: false, music: '', musicTracks: [], musicIndex: 0 },
   todos: [], wishes: [], story: [], letters: [], capsules: [], book: [],
   quiz: [
     { q: 'Jelly seperti apa yang Uun suka?', options: ['Jelly bintang', 'Jelly kopi', 'Jelly rasa pedas'], answer: 0 },
@@ -31,6 +31,7 @@ function responsiveImage(id){if(id==='uun')return 'srcset="assets/optimized/uun-
 function dateLabel(value) { if (!value) return 'Tanggal belum diatur'; const d = new Date(`${value}T12:00:00`); return Number.isNaN(d.getTime()) ? 'Tanggal belum diatur' : new Intl.DateTimeFormat('id-ID',{dateStyle:'long'}).format(d); }
 function toast(message) { const node=$('#toast'); if (!node) return; node.textContent=message; node.classList.add('show'); clearTimeout(toast.timer); toast.timer=setTimeout(()=>node.classList.remove('show'),3000); }
 let settings = {...defaults.settings, ...read('settings', {}), theme: read('settings', {}).theme || read('theme', defaults.settings.theme)};
+if (settings.uun !== 'Uun' && /\(Uun\)$/i.test(settings.uun)) { settings.uun = 'Uun'; save('settings', settings); }
 // Replace the old example date, while preserving any date the couple set themselves.
 if (!settings.startDate || settings.startDate === '2025-02-14') { settings.startDate = defaults.settings.startDate; save('settings',settings); }
 let currentView = 'home';
