@@ -14,6 +14,19 @@ Buka folder ini di VS Code lalu jalankan `index.html` dengan Live Server. Untuk 
 
 GitHub Pages membuat situs dapat diakses publik. Foto utama dan file lain yang disertakan di repo dapat dilihat siapa pun yang membuka situs. Data cerita, surat, mood, dan daftar yang dimasukkan pengunjung tersimpan di browser/perangkat masing-masing; data itu belum tersinkron antara Abbas dan Uun. Musik yang diunggah juga tersimpan lokal di browser.
 
+## Buat APK Android
+
+Setiap perubahan website di cabang `main` akan memicu workflow **Build Android APK**. Setelah workflow selesai:
+
+1. Buka tab **Actions** di repo GitHub.
+2. Pilih run **Build Android APK** yang terbaru.
+3. Unduh artifact `girlfriends-kompleks-debug-apk`, lalu ekstrak file APK.
+4. Kirim APK ke ponsel Android dan buka file tersebut untuk memasang aplikasi.
+
+APK yang dibuat adalah versi debug untuk dipasang langsung. Workflow menyimpan artifact selama 30 hari. Android mungkin meminta izin memasang aplikasi dari browser atau file manager.
+
+Untuk membangun dari komputer sendiri, pasang Node.js 22 atau yang lebih baru dan Android Studio dengan Android SDK API 36. Jalankan `npm install`, `npm run build:web`, lalu `npx cap add android` (cukup sekali). Setelah perubahan website, jalankan `npm run build:web` dan `npx cap sync android`. Buka proyek dengan `npx cap open android`, lalu pilih **Build > Build APK(s)**. APK debug lokal berada di `android/app/build/outputs/apk/debug/app-debug.apk`.
+
 ## Isi proyek
 
 - `index.html`, `style.css`, `script.js`: aplikasi dan tampilan responsif.
