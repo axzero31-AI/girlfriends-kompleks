@@ -849,3 +849,27 @@ body {
   .glass-card, .panel, .shortcut-bar, .bottom-strip { box-shadow: 0 8px 24px rgba(0,0,0,.16), inset 0 1px 0 rgba(255,255,255,.05); }
   .petal { text-shadow: 0 0 6px rgba(255,151,205,.55); }
 }
+
+/* Mobile player: keep the track readable and put controls on their own row. */
+@media (max-width: 600px) {
+  .bottom-strip { align-items: stretch; gap: 12px; padding: 14px; }
+  .music-card {
+    display: grid; grid-template-columns: 48px minmax(0, 1fr);
+    grid-template-areas: "art track" "controls controls";
+    align-items: center; gap: 10px; flex: 1 0 100%; min-width: 0;
+  }
+  .music-card .album-art { grid-area: art; width: 46px; height: 46px; flex-basis: 46px; }
+  .music-card .track-info { grid-area: track; width: 100%; min-width: 0; gap: 4px; }
+  .music-card .track-info b, .music-card .track-info small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .music-card .track-info b { font-size: 12px; }
+  .music-card .track-info small { font-size: 10px; }
+  .music-controls { grid-area: controls; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: center; gap: 8px; width: 100%; }
+  .music-card .player-control { width: 100%; min-width: 0; height: 40px; flex: initial; }
+  .music-card .volume-control { width: 100%; max-width: none; min-width: 0; margin: 0; }
+  .music-card .seek-control { display: block; min-width: 0; margin-top: 4px; }
+  .memory-stat { min-width: 0; }
+  .memory-stat small { font-size: 10px; white-space: normal; }
+  .footer { padding-top: 16px; }
+  .footer p { font-size: 10px; line-height: 1.5; }
+  .footer-meta { gap: 7px 12px; font-size: 9px; line-height: 1.5; }
+}
