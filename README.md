@@ -24,8 +24,9 @@ GitHub Pages membuat situs dapat diakses publik. Foto utama dan file lain yang d
 
 ## Fitur
 
-- Beranda dengan tracker hubungan, mood, foto polaroid, galeri, dan pintasan.
+- Beranda dengan hitungan sejak 31 Juli 2026, ulang tahun Abbas dan Uun, profil kesukaan, ide jalan-jalan, foto polaroid, galeri, dan pintasan.
 - Our Story, Gallery, Love Letter, Mini Games, To-do List, Wishlist, Time Capsule, Memory Book, dan Settings.
+- Love Duel 1 vs 1 bergiliran, Tic Tac Toe 1 vs 1, kuis personal, dan riwayat skor hingga 50 permainan; riwayat tersimpan lokal di perangkat yang dipakai bermain.
 - Preferensi, cerita, surat, permainan, dan daftar tersimpan di browser lokal.
 - Foto dan musik tambahan disimpan pada browser/perangkat yang mengunggahnya.
 - Tema terang/gelap, navigasi keyboard, animasi yang menghormati `prefers-reduced-motion`, dan tata letak responsif.
