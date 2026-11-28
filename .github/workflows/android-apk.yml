@@ -46,6 +46,8 @@ jobs:
         run: npx cap add android
       - name: Sync web app into Android
         run: npx cap sync android
+      - name: Apply branded launcher icon
+        run: node scripts/apply-android-icon.mjs
       - name: Build debug APK
         run: cd android && ./gradlew assembleDebug
       - name: Upload APK
